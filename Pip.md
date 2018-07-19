@@ -1,0 +1,1 @@
+Pip is the defacto package manager in python. If you have some python code that you want other users to be able to  access and use with a simple ```pip install <package>```, then this guide will show you how!
